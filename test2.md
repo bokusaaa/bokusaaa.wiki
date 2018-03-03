@@ -12,4 +12,8 @@
 
 ## 注釈
 注釈のようなことを実現可能です<sup>[1](#note1)</sup>
+<br>
+<br>
+<br>
+<br>
 <small id="note1">無理やりですが</small>
