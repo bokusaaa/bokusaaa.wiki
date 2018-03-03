@@ -3,6 +3,7 @@
 2行目
   
 ## リンク
-[google](http://www.google.co.jp/)　　
 [yahoo japan][yahoo]　　
-[yahoo]: http://www.yahoo.co.jp
+[yahoo]: http://www.yahoo.co.jp　　
+　　
+[google](http://www.google.co.jp/)　　
