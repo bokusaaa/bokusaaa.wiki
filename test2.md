@@ -15,6 +15,14 @@
 <p class="warn">**注意** 気をつけてください</p>
 <p class="alert">**警告** 細心の注意を払ってください</p>
 
+## シーケンス図
+<div class="sequence">
+Andrew->China: Says Hello
+Note right of China: China thinks\nabout it
+China-->Andrew: How are you?
+Andrew->>China: I am good thanks!
+</div>
+
 ## 注釈
 注釈のようなことを実現可能です<sup>[1](#note1)</sup>
 <br>
