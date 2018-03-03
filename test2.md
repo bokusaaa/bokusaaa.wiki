@@ -4,6 +4,4 @@
   
 ## リンク
 [yahoo japan][yahoo]　　
-[yahoo]: http://www.yahoo.co.jp　　
-　　
-[google](http://www.google.co.jp/)　　
+[yahoo]: http://www.yahoo.co.jp
