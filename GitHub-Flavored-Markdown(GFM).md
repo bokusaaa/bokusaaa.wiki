@@ -1,4 +1,5 @@
 ### 標準のMarkdownを元にGFMでは以下のような拡張がされています
+<https://help.github.com/articles/basic-writing-and-formatting-syntax/>  
 ```
 1. _(アンダースコア)での強調の無効化
 2. 段落中の文末にスペースを2つ以上入れなくても改行されます
