@@ -11,9 +11,9 @@
 シンプルな | テーブルです
 
 ## テーブル(2)
-|Name      |Point|Required|
-|:---------|----:|:------:|
-|Java      |150  |true    |
-|C         |70   |false   |
-|JavaScript|70   |false   |
-|HTML      |120  |true    |
+| Name | Point | Required |
+|:-----|------:|:--------:|
+| Java | 150 | true |
+| C | 70 | false |
+| JavaScript | 70 | false |
+| HTML | 120 | true |
